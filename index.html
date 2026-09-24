@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trafalgar — Healthcare made simple</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <nav class="header__nav" aria-label="Main navigation">
+      <ul class="header__menu">
+        <li class="header__menu-item header__menu-item--active"><a href="#" class="header__link">Home</a></li>
+        <li class="header__menu-item"><a href="#" class="header__link">Find a doctor</a></li>
+        <li class="header__menu-item"><a href="#" class="header__link">Apps</a></li>
+        <li class="header__menu-item"><a href="#" class="header__link">Testimonials</a></li>
+        <li class="header__menu-item"><a href="#" class="header__link">About us</a></li>
+      </ul>
+    </nav>
+    <a href="#" class="header__logo">
+      <span class="header__logo-icon">T</span>
+      Trafalgar
+    </a>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="hero__content">
+        <h1 class="hero__title">Download our<br>mobile apps</h1>
+        <span class="hero__divider"></span>
+        <p class="hero__text">Our dedicated patient engagement app and web portal allow you to access information instantaneously (no tedious form, long calls, or administrative hassle) and securely</p>
+        <a href="#" class="hero__button">
+          Download
+          <svg class="hero__button-icon" width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M6 1V11M6 11L1.5 6.5M6 11L10.5 6.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+
+      <div class="hero__illustration">
+        <img src="images/headerphoto.png" alt="" class="hero__illustration-img">
+      </div>
+    </section>
+    <div class="articles-wrapper">
+      <img src="images/shape.png" alt="" class="articles__blob">
+      <img src="images/dot.png" alt="" class="articles__dots">
+
+
+      <section class="articles">
+        <h2 class="articles__title">Check out our latest article</h2>
+        <span class="articles__divider"></span>
+
+        <ul class="articles__grid">
+          <li class="article-card">
+            <img src="images/card1.png" alt="" class="article-card__image">
+            <h3 class="article-card__title">Disease detection, check up in the laboratory</h3>
+            <p class="article-card__text">In this case, the role of the health laboratory is very important to do a disease detection...</p>
+            <a href="#" class="article-card__link">Read more →</a>
+          </li>
+          <li class="article-card">
+            <img src="images/card2.png" alt="" class="article-card__image">
+            <h3 class="article-card__title">Herbal medicines that are safe for consumption</h3>
+            <p class="article-card__text">Herbal medicine is very widely used at this time because of its very good for your health...</p>
+            <a href="#" class="article-card__link">Read more →</a>
+          </li>
+          <li class="article-card">
+            <img src="images/card3.png" alt="" class="article-card__image">
+            <h3 class="article-card__title">Natural care for healthy facial skin</h3>
+            <p class="article-card__text">A healthy lifestyle should start from now and also for your skin health. There are some...</p>
+            <a href="#" class="article-card__link">Read more →</a>
+          </li>
+        </ul>
+
+      <a href="#" class="articles__view-all">View all</a>
+    </section>
+
+    </div>
+
+    <section class="testimonials">
+      <div class="testimonials__card">
+        <h2 class="testimonials__title">What our customer are saying</h2>
+        <span class="testimonials__divider"></span>
+
+        <div class="testimonial">
+          <img src="images/avatar.png" alt="" class="testimonial__avatar">
+          <div class="testimonial__author">
+            <p class="testimonial__name">Edward Newgate</p>
+            <p class="testimonial__role">Founder Circle</p>
+          </div>
+          <p class="testimonial__quote">"Our dedicated patient engagement app and web portal allow you to access information instantaneously (no tedious form, long calls, or administrative hassle) and securely"</p>
+        </div>
+      </div>
+
+      <div class="testimonials__nav">
+        <button type="button" class="testimonials__arrow" aria-label="Previous testimonial">←</button>
+        <ul class="testimonials__dots">
+          <li class="testimonials__dot testimonials__dot--active"></li>
+          <li class="testimonials__dot"></li>
+          <li class="testimonials__dot"></li>
+          <li class="testimonials__dot"></li>
+        </ul>
+        <button type="button" class="testimonials__arrow" aria-label="Next testimonial">→</button>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <!-- <img src="images/dot.png" alt="" class="footer__dots"> -->
+    <a href="#" class="footer__logo">
+      <span class="footer__logo-icon">T</span>
+      Trafalgar
+    </a>
+    <nav class="footer__nav" aria-label="Footer navigation">
+      <ul class="footer__menu">
+        <li><a href="#" class="footer__link">Company</a></li>
+        <li><a href="#" class="footer__link">Region</a></li>
+        <li><a href="#" class="footer__link">Help</a></li>
+      </ul>
+    </nav>
+  </footer>
+
+</body>
+</html>
