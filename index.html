@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>View Page — My Printers</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/cards.css">
+  <link rel="stylesheet" href="css/modal.css">
+</head>
+<body>
+  <div class="window">
+    <header class="header">
+      <nav class="nav">
+        <a href="index.html" class="nav__brand">My Printers</a>
+        <ul class="nav__tabs">
+          <li><a href="index.html" class="nav__tab nav__tab--active">My Printers</a></li>
+          <li><a href="create.html" class="nav__tab">Create Printer</a></li>
+        </ul>
+        <div class="nav__search">
+          <input type="text" id="search-input" class="search-input" placeholder="Type something...">
+          <button type="button" id="search-btn" class="btn btn--outline-blue">Search</button>
+          <button type="button" id="clear-btn" class="btn btn--outline-gray">Clear</button>
+        </div>
+      </nav>
+    </header>
+
+    <main class="main">
+      <aside class="sidebar">
+        <h1 class="sidebar__title">Manage printers</h1>
+
+        <div class="sidebar__block">
+          <label class="toggle">
+            <span class="toggle__text">Sort by the most<br>expensive printers</span>
+            <input type="checkbox" id="sort-toggle" class="toggle__input">
+            <span class="toggle__track"><span class="toggle__thumb"></span></span>
+          </label>
+        </div>
+
+        <div class="sidebar__block">
+          <p class="sidebar__label">Count total price of all printers:</p>
+          <button type="button" id="count-btn" class="btn btn--primary btn--wide">Count</button>
+          <p class="sidebar__total">Total price: <span id="total-price">—</span></p>
+        </div>
+      </aside>
+
+      <section class="content">
+        <div id="printers-grid" class="cards-grid"></div>
+        <p id="no-results" class="no-results" hidden>No printers found.</p>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/view.js"></script>
+</body>
+</html>
