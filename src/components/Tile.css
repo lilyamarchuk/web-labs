@@ -1,0 +1,26 @@
+.tile {
+  text-align: center;
+}
+
+.tile__img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  margin-bottom: 14px;
+  display: block;
+  background: #d9d9d9;
+}
+
+.tile__title {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.tile__text {
+  font-size: 0.85rem;
+  color: #666;
+  max-width: 220px;
+  margin: 0 auto;
+  line-height: 1.45;
+}

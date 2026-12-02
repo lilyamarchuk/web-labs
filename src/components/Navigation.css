@@ -1,0 +1,22 @@
+.nav__list {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav__link {
+  display: inline-block;
+  padding: 8px 18px;
+  border-radius: 999px;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+.nav__link--active {
+  background: #c8c8c8;
+  font-weight: 600;
+}
+
+.nav__link:hover:not(.nav__link--active) {
+  background: #f0f0f0;
+}
