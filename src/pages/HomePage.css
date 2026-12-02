@@ -1,0 +1,60 @@
+.home-extra {
+  padding: 8px 0 48px;
+}
+
+.home-extra__action {
+  display: flex;
+  justify-content: center;
+}
+
+.home-extra__content {
+  animation: fadeIn 0.3s ease;
+}
+
+.home-extra__title {
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.home-extra__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.home-extra__card {
+  background: #f5f5f5;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.home-extra__card h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.home-extra__card p {
+  font-size: 0.88rem;
+  color: #555;
+  line-height: 1.5;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 700px) {
+  .home-extra__grid {
+    grid-template-columns: 1fr;
+  }
+}
