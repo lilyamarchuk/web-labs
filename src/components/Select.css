@@ -1,0 +1,28 @@
+.select {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.select__label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.select__control {
+  padding: 10px 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-family: inherit;
+  background: #fff;
+  color: #222;
+  min-width: 160px;
+  cursor: pointer;
+}
+
+.select__control:focus {
+  outline: none;
+  border-color: #333;
+}
