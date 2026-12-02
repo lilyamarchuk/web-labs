@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Page — My Printers</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/forms.css">
+  <link rel="stylesheet" href="css/modal.css">
+</head>
+<body>
+  <div class="window">
+    <header class="header">
+      <nav class="nav">
+        <a href="index.html" class="nav__brand">My Printers</a>
+        <ul class="nav__tabs">
+          <li><a href="index.html" class="nav__tab">My Printers</a></li>
+          <li><a href="create.html" class="nav__tab nav__tab--active">Create Printer</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="main main--form">
+      <div class="form-page">
+        <h1 class="form-page__title">Create printer</h1>
+
+        <form id="create-form" class="form" novalidate>
+          <div class="form__group">
+            <label class="form__label" for="name">Title (назва)</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              class="form__input"
+              placeholder="Text..."
+              required
+              minlength="2"
+              maxlength="80"
+            >
+          </div>
+
+          <div class="form__group">
+            <label class="form__label" for="speed">Print speed (стор./хв)</label>
+            <input
+              type="number"
+              id="speed"
+              name="speed"
+              class="form__input"
+              placeholder="e.g. 20"
+              required
+              min="1"
+              max="200"
+              step="1"
+            >
+          </div>
+
+          <div class="form__group">
+            <label class="form__label" for="price">Price (грн)</label>
+            <input
+              type="number"
+              id="price"
+              name="price"
+              class="form__input"
+              placeholder="e.g. 5000"
+              required
+              min="1"
+              max="999999"
+              step="1"
+            >
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--submit">Submit</button>
+        </form>
+      </div>
+    </main>
+  </div>
+
+  <!-- Styled modal (bonus) -->
+  <div id="modal" class="modal" hidden>
+    <div class="modal__backdrop"></div>
+    <div class="modal__dialog" role="alertdialog">
+      <p class="modal__message" id="modal-message">Oh snap! Change a few things up and try submitting again.</p>
+      <button type="button" class="modal__close" id="modal-close" aria-label="Close">×</button>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/modal.js"></script>
+  <script src="js/create.js"></script>
+</body>
+</html>

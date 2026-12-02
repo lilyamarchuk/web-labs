@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "name": "HP LaserJet Pro M404dn",
+    "pagesPerMinute": 38,
+    "price": 12500,
+    "image": "img/p1.jpg",
+    "updatedAgo": "2 mins ago"
+  },
+  {
+    "id": 2,
+    "name": "Canon PIXMA G3411",
+    "pagesPerMinute": 9,
+    "price": 7200,
+    "image": "img/p2.jpg",
+    "updatedAgo": "5 mins ago"
+  },
+  {
+    "id": 3,
+    "name": "Epson EcoTank L3250",
+    "pagesPerMinute": 10,
+    "price": 8900,
+    "image": "img/p3.jpg",
+    "updatedAgo": "1 min ago"
+  },
+  {
+    "id": 4,
+    "name": "Brother HL-L2350DW",
+    "pagesPerMinute": 30,
+    "price": 9800,
+    "image": "img/p4.jpg",
+    "updatedAgo": "8 mins ago"
+  },
+  {
+    "id": 5,
+    "name": "Samsung Xpress M2020",
+    "pagesPerMinute": 20,
+    "price": 5500,
+    "image": "img/p5.jpg",
+    "updatedAgo": "3 mins ago"
+  },
+  {
+    "id": 6,
+    "name": "Xerox Phaser 3020",
+    "pagesPerMinute": 20,
+    "price": 6100,
+    "image": "img/p6.jpg",
+    "updatedAgo": "12 mins ago"
+  },
+  {
+    "id": 7,
+    "name": "Kyocera ECOSYS P2040dn",
+    "pagesPerMinute": 40,
+    "price": 15200,
+    "image": "img/p7.jpg",
+    "updatedAgo": "4 mins ago"
+  },
+  {
+    "id": 8,
+    "name": "Lexmark B2236dw",
+    "pagesPerMinute": 34,
+    "price": 11000,
+    "image": "img/p8.jpg",
+    "updatedAgo": "6 mins ago"
+  }
+]

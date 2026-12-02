@@ -1,0 +1,52 @@
+/* Create / Edit form pages */
+.form-page {
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 48px 24px 56px;
+  background: #fff;
+}
+
+.form-page__title {
+  font-size: 1.6rem;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 28px;
+  color: #222;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.form__group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form__label {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #444;
+}
+
+.form__input {
+  padding: 9px 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background: #fff;
+  font-size: 0.9rem;
+  transition: border-color 0.15s;
+}
+
+.form__input:focus {
+  outline: none;
+  border-color: #1a73e8;
+  box-shadow: 0 0 0 2px rgba(26, 115, 232, 0.15);
+}
+
+.form__input:invalid:not(:placeholder-shown):not(:focus) {
+  border-color: #e57373;
+}
