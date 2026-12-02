@@ -1,0 +1,12 @@
+.primary-btn {
+  background: #333;
+  color: #fff;
+  padding: 12px 28px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.primary-btn:hover {
+  background: #111;
+}

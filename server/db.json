@@ -1,0 +1,84 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "HP LaserJet Pro",
+      "type": "Laser",
+      "price": 8990,
+      "description": "Fast black and white printing up to 38 pages per minute. Duplex printing. A reliable choice for the office.",
+      "image": "/images/hp-laserjet.svg",
+      "brand": "HP",
+      "colors": ["Black", "White", "Gray"]
+    },
+    {
+      "id": 2,
+      "name": "Canon PIXMA",
+      "type": "Inkjet",
+      "price": 5490,
+      "description": "Continuous ink supply system. Economical color printing for photos and documents.",
+      "image": "/images/canon-pixma.svg",
+      "brand": "Canon",
+      "colors": ["Black", "White", "Blue"]
+    },
+    {
+      "id": 3,
+      "name": "Epson EcoTank",
+      "type": "Inkjet",
+      "price": 6990,
+      "description": "Wi-Fi and mobile printing. Low cost per page thanks to large ink tanks.",
+      "image": "/images/epson-ecotank.svg",
+      "brand": "Epson",
+      "colors": ["Black", "White", "Green"]
+    },
+    {
+      "id": 4,
+      "name": "Brother HL",
+      "type": "Laser",
+      "price": 6490,
+      "description": "Compact laser printer with Wi-Fi and duplex printing. Ideal for home use.",
+      "image": "/images/brother-hl.svg",
+      "brand": "Brother",
+      "colors": ["Black", "Gray"]
+    },
+    {
+      "id": 5,
+      "name": "Samsung Xpress",
+      "type": "Laser",
+      "price": 7890,
+      "description": "Multifunction device for the office. Scanning, copying, and fast printing.",
+      "image": "/images/samsung-xpress.svg",
+      "brand": "Samsung",
+      "colors": ["Black", "White", "Silver"]
+    },
+    {
+      "id": 6,
+      "name": "Xerox Phaser",
+      "type": "Laser",
+      "price": 4590,
+      "description": "Reliable home printer. Quiet operation and simple maintenance.",
+      "image": "/images/xerox-phaser.svg",
+      "brand": "Xerox",
+      "colors": ["Black", "White"]
+    },
+    {
+      "id": 7,
+      "name": "Kyocera ECOSYS",
+      "type": "Laser",
+      "price": 10290,
+      "description": "Energy-efficient office printer with high productivity and long-life cartridges.",
+      "image": "/images/kyocera-ecosys.svg",
+      "brand": "Kyocera",
+      "colors": ["Black", "Gray", "White"]
+    },
+    {
+      "id": 8,
+      "name": "Lexmark B",
+      "type": "Laser",
+      "price": 5790,
+      "description": "Reliable laser printer for a small office. Easy cartridge replacement.",
+      "image": "/images/lexmark-b.svg",
+      "brand": "Lexmark",
+      "colors": ["Black", "Gray"]
+    }
+  ]
+}
