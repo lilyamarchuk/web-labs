@@ -1,0 +1,37 @@
+:root {
+  --color-primary: #4F8DF0;
+  --color-primary-dark: #3D6FD1;
+  --color-text-dark: #1B1D21;
+  --color-text-gray: #8A8F98;
+  --color-bg-section: #F1F6FE;
+  --color-white: #FFFFFF;
+  --gradient-blue: linear-gradient(120deg, #5A98F2 0%, #67C3F3 100%);
+
+  --font-heading: 'Poppins', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  --container-width: 1180px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-text-dark);
+  background: var(--color-white);
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}

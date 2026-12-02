@@ -1,0 +1,59 @@
+.article-card {
+  transition: transform 0.3s cubic-bezier(0.25, 1, 0.5, 1), box-shadow 0.3s ease;
+}
+
+.article-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.articles__view-all {
+  transition: transform 0.3s ease, background 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.articles__view-all:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(79, 141, 240, 0.3);
+}
+
+@keyframes heroFloat {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.hero__illustration-img {
+  animation: heroFloat 4s ease-in-out infinite;
+}
+
+@keyframes pulseDot {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.35);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.testimonials__dot--active {
+  animation: pulseDot 2s infinite ease-in-out;
+}
+
+.header__logo-icon,
+.footer__logo-icon {
+  transition: transform 0.4s ease;
+}
+
+.header__logo:hover .header__logo-icon,
+.footer__logo:hover .footer__logo-icon {
+  transform: rotate(360deg);
+}
